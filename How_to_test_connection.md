@@ -22,3 +22,4 @@ If you have your wallet configured to support the Polygon Mumbai Testnet, then y
 
 1. If you need MATIC on the Mumbai Testnet to pay for transactions, you can use the MATIC Faucat at https://faucet.polygon.technology/
 1. If you need Testcoins (Our fake USDC for testing), use the faucet at the bottom right of the page. It will take up to a minute to transfer the coins. Please do not leave the page or reload it while you wait for the transfer. 
+   The decimals on the Testcoin is off by 12, so the wallet will show much less than you really have. we only use 8 decimals like USDC does instead of 18 which is configured in the TestCoinb contract. Please ignore this shortcoming. ;-)
