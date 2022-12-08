@@ -2,14 +2,15 @@
 
 **Please make sure your Wallet is connected to the Mumbai Testnet before using the page**.
 
+If your wallet is not connected, you will see a warning and the option to switch the network. If the network is unknown, then you have the option to add it to your wallet. 
+
 ## How to get coins
 
 1. If you need MATIC on the Mumbai Testnet to pay for transactions, you can use the MATIC Faucat at https://faucet.polygon.technology/
-1. If you need Testcoins (Our fake USDC for testing), use the faucet at the bottom right of the page. It will take up to a minute to transfer the coins. Please do not leave the page or reload it while you wait for the transfer. 
-   The decimals on the Testcoin is off by 12, so the wallet will show much less than you really have. we only use 8 decimals like USDC does instead of 18 which is configured in the TestCoinb contract. Please ignore this shortcoming. ;-)
-   To see the test USDT (or TDY) in your Metamask, import the token `0x01812bd15a1fB7Bf360774c26004dE92f18B31b9` into your wallet. 
+1. If you need fake USDT (Our own fake USDT used for testing), use the faucet at the bottom right of the page (click _USDT FAUCET`). It will take up to a minute to transfer the coins. Please do not leave the page or reload it while you wait for the transfer. 
+   To see the test USDT in your Metamask, import the token `0xbB1d59c1ec9f06D1CDDdE2593bB45B96c988E538` into your wallet. 
 
-## Wallet configuration for Polygon Mumbai Testnet
+## Manual wallet configuration for Polygon Mumbai Testnet
 
 If you have your wallet configured to support the Polygon Mumbai Testnet, then you can skip this and continue straight to the [test page](https://ui.depeg-test.etherisc.com/).
 
