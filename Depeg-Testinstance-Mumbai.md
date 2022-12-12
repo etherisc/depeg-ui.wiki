@@ -7,7 +7,7 @@ If your wallet is not connected, you will see a warning and the option to switch
 ## How to get coins
 
 1. If you need MATIC on the Mumbai Testnet to pay for transactions, you can use the MATIC Faucat at https://faucet.polygon.technology/
-1. If you need fake USDT (Our own fake USDT used for testing), use the faucet at the bottom right of the page (click the _USDT FAUCET_ link). It will take up to a minute to transfer the coins. Please do not leave the page or reload it while you wait for the transfer. 
+1. If you need fake USDT (Our own fake USDT used for testing), use the faucet at the bottom right of any depeg product page (click the _USDT FAUCET_ link). It will take up to a minute to transfer the coins. Please do not leave the page or reload it while you wait for the transfer. 
    To see the test USDT in your Metamask, import the token `0xbB1d59c1ec9f06D1CDDdE2593bB45B96c988E538` into your wallet. 
 <img width="600" alt="Etherisc_depeg_protection_and_moo" src="https://user-images.githubusercontent.com/7255610/207027713-660b9f53-d52b-4800-abeb-e387d4e1bac4.png">
 
