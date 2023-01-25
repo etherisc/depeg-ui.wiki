@@ -4,10 +4,10 @@ We’re classifying and rewarding bug hunters like this:
 
 | Category  | Example | $DIP per bug |
 | ------------- | ------------- | ----- |
-| High  | Exploits, vulnerabilities or errors that will certainly or probabilistically lead towards loss of funds, control, or impairment of the application or the contract and its functions. E.g. loss of control over instance, staked funds vulnerabilities. | 25000 |
-| Medium  | Bugs or issues that may be subject to exploit, though their impact is somewhat limited. E.g. inability to use policy / risk bundle / staking as intended | 10000 |
-| Low  | Effects are minimal in isolation and do not pose a significant danger to the project or its users. E.g. invalid error messages, missing links | 2000 |
-| Informational  | Consistency, syntax or style best practices. Generally pose a negligible level of risk, if any. E.g. typos, formatting of numbers. | 1000 |
+| High  | Exploits, vulnerabilities or errors that will certainly or probabilistically lead towards loss of funds, control, or impairment of the application or the contract and its functions. E.g. loss of control over instance, staked funds vulnerabilities. | 25,000 |
+| Medium  | Bugs or issues that may be subject to exploit, though their impact is somewhat limited. E.g. inability to use policy / risk bundle / staking as intended | 10,000 |
+| Low  | Effects are minimal in isolation and do not pose a significant danger to the project or its users. E.g. invalid error messages, missing links | 2,000 |
+| Informational  | Consistency, syntax or style best practices. Generally pose a negligible level of risk, if any. E.g. typos, formatting of numbers. | 1,000 |
 
 **Links below will be added soon** 
 To help you on your hunt, we’ve pulled together a draft set of [use cases]() to show you how the products are intended to work. And a [Guide]() on how to use the testnet - you’ll be using _fake_ DIP, USDC and MATIC on the Polygon testnet. The final product will go live on the Ethereum main net. 
