@@ -28,7 +28,7 @@ We want this to be super transparent so please put any feedback / your bugs into
 * Remember that we’ll only reward unique bugs found, so keep an eye on Github to check out which bugs have already been found (you don’t need a Github account to see this). [Depeg webapp issues](https://github.com/etherisc/depeg-ui/issues), [Depeg smart contracts issues](https://github.com/etherisc/depeg-contracts/issues), [Staking webapp issues](https://github.com/etherisc/staking-ui/issues) 
 * We’ll aim to pay DIP tokens 72h after verification by the Etherisc team that the bug is authentic and unique. Keep an eye on the Github issue to check the status of your bug
 * If you spot somebody that needs help during the hunt, or something doesn’t seem right, please support / call it out! 🙂
-* DM Susy Etherisc / DrivingSunshine#0952 your wallet address in Discord once your bug has been verified - we’ll then authenticate and transfer DIP or GitHub chat tool Direct Message
+* Once your bug has been verified we’ll notify you about the bug bounty you receive.
 * The Etherisc team has final say on which category the bug fits into, and who receives the DIP Super Hunter reward, it’s up to the Etherisc team how to do this
 * The Etherisc team has already tested the products so is not taking part in the hunt or receiving $DIP for the hunt
 * This is a first for Etherisc so any suggestions / feedback welcome
