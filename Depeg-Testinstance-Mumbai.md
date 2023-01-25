@@ -1,5 +1,9 @@
 # How to connect to our public test instance
 
+Our public test instances are here: 
+* Depeg protection: https://ui.depeg-test.etherisc.com/
+* Staking: https://staking.depeg-test.etherisc.com/
+
 **Please make sure your Wallet is connected to the Mumbai Testnet before using the page**.
 
 If your wallet is not connected, you will see a warning and the option to switch the network. If the network is unknown, then you have the option to add it to your wallet. 
