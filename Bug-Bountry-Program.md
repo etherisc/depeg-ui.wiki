@@ -19,9 +19,9 @@ We’re also looking for constructive feedback for these draft use cases and….
 We want this to be super transparent so please put any feedback / your bugs into:
 * the [#depeg insurance discord](https://discord.com/channels/359544998594609152/1052877503267618866)
 * (If you’re techy 😉 ) directly in Github 
-  * [Create Depeg webapp issue](https://github.com/etherisc/depeg-ui/issues)
-  * [Create smart contracts issue](https://github.com/etherisc/depeg-contracts/issues)
-  * [Create Staking webapp issue](https://github.com/etherisc/staking-ui/issues)
+  * [Create Depeg webapp issue](https://github.com/etherisc/depeg-ui/issues/new?assignees=&labels=bug%2Cbug+bounty&template=bug_bounty.yml&title=%5BBug%5D%3A+)
+  * [Create Staking webapp issue](https://github.com/etherisc/staking-ui/issues/new?assignees=&labels=bug%2Cbug+bounty&template=bug_bounty.yml&title=%5BBug%5D%3A+)
+  * [Create smart contracts issue](https://github.com/etherisc/depeg-contracts/issues/new?assignees=&labels=bug%2Cbug+bounty&template=bug_bounty.yml&title=%5BBug%5D%3A+)
 
 # General Rules
 
