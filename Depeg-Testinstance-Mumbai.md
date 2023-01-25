@@ -4,7 +4,9 @@ Our public test instances are here:
 * Depeg protection: https://ui.depeg-test.etherisc.com/
 * Staking: https://staking.depeg-test.etherisc.com/
 
-To use the test application, you need to switch your wallet to the Mumbai Testnet. If your wallet is not connected, you will see a warning and the option to switch the network. If the network is not yet configured in the wallet, you have the option to add it to your wallet automatically - just click the button and your wallet will open and you can add and switch the network with a single click.
+To use the test application, you need to switch your wallet to the Mumbai Testnet. If your wallet is not connected, you will see a warning and the option to switch the network:
+![image](https://user-images.githubusercontent.com/431015/214704280-8cb7ef0e-6ffd-4604-ba7b-dbe984a30ae4.png)
+If the network is not yet configured in the wallet, you have the option to add it to your wallet automatically - just click the button and your wallet will open and you can add and switch the network with a single click.
 
 ## How to get coins
 
