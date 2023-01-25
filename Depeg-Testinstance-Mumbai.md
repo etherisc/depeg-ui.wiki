@@ -21,7 +21,8 @@ If your wallet is not connected, you will see a warning and the option to switch
 If you have your wallet configured to support the Polygon Mumbai Testnet, then you can skip this and continue straight to the [test page](https://ui.depeg-test.etherisc.com/).
 
 1. If you don't have a wallet app yet, then install a wallet app. For example [Metamask](https://metamask.io/)
-1. Visit [Chainlist](https://chainlist.org/?search=mumbai&testnets=true) and click on `Connect wallet`. 
+1. After installing the wallet, reload our app. You will see a button to switch & add the Mumbai Testnet.
+1. In Metamask, you need to confirm the network details. The parameters are preconfigured.
 1. Alternativly, you can enter the chain parameters manually: open the settings of your wallet app and go to the networks section. In metamask this is called 'Networks'. Then choose to add new network. 
 1. Enter the configuration
    1. Network name: `Mumbai`
